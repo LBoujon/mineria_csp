@@ -1,0 +1,43 @@
+{
+  "id": "europepmc_PMC12691248",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC12691248",
+  "doi": "10.1039/d5ce00989h",
+  "titulo": "Exploring non-covalent interactions in binary aromatic complexes.",
+  "compuesto": "p-xylene : p-C6F4Cl2 (1:1)",
+  "forma": "phase III",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "calidad_pxrd": "mezcla",
+  "cita_literal": "The powder diffraction patterns of “phase III” of p -C 6 H 4 Me 2 : p -C 6 F 4 Cl 2 could not be indexed. Repeat measurements suggested that the solid produced by quenching might be a mixture of two phases. In the absence of a crystal structure solution, one might speculate that the structure of phase III might have similar pack",
+  "estado_cita": "no comprobado",
+  "texto_completo_usado": true,
+  "radiacion": null,
+  "lambda": null,
+  "lambda_origen": null,
+  "confianza": 0.9,
+  "razon": "El texto indica que la fase III no se pudo indexar y sugiere mezcla de fases; la estructura sigue sin resolverse tras el trabajo.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "Fig. S1). These two solid-state phases were also observed by VT-PXRD",
+      "PXRD using 10 K steps in temperature ( Fig. 2"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 0,
+    "ejemplos": []
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-23T14:57:36.810789+00:00"
+}

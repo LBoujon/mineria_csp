@@ -1,0 +1,39 @@
+{
+  "id": "europepmc_PMC11707738",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC11707738",
+  "doi": "10.1021/acsmaterialslett.4c01465",
+  "titulo": "Probing the Design Rules for Optimizing Electron Spin Relaxation in Densely Packed Triplet Media for Quantum Applications.",
+  "compuesto": "9-AAN:TCNB",
+  "forma": "cocristal",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "While we were unable to solve the structure of 9-AAN:TCNB used in this study ourselves, the structures of both polymorphs have been reported Wang et al. 55",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": null,
+  "lambda": null,
+  "lambda_origen": null,
+  "confianza": 0.85,
+  "razon": "El texto indica explícitamente que no pudieron resolver la estructura del cocristal 9-AAN:TCNB en este trabajo, aunque menciona que estructuras de polimorfos previos existen. La fase estudiada aquí sigue sin resolver por los autores.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": false,
+    "pxrd_en_figura": false,
+    "ejemplos": []
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 0,
+    "ejemplos": []
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-22T23:54:31.604555+00:00"
+}

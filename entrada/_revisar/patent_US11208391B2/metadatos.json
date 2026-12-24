@@ -1,0 +1,32 @@
+{
+  "id": "patent_US11208391B2",
+  "fuente": "google_patents",
+  "url": "https://patents.google.com/patent/US11208391B2/en",
+  "doi": null,
+  "titulo": "US11208391B2 - Polymorphs and new path to synthesize Tafamidis",
+  "compuesto": "Tafamidis (2-(3,5-dichlorophenyl)-1,3-benzoxazole-6-carboxylic acid * (2R,3R,4R,5S)-6-(methyl-amino)-hexane-1,2,3,4,5-pentol)",
+  "forma": "nuevos polimorfos cristalinos de Tafamidis",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "a specific crystalline form of 6-carboxy-2-(3,5-dichlorophenyl)-benzoxazole meglumine is in addition disclosed in WO 2013/038351 A1. Said crystalline form has a powder X-ray diffraction pattern comprising peaks at diffraction angles (2θ) of 10.7 ± 0.2, 11.8 ± 0.2, and 13.3 ± 0.2.",
+  "estado_cita": "no comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "Cu Kα",
+  "lambda": 1.54184,
+  "lambda_origen": "regex",
+  "confianza": 0.95,
+  "razon": "La patente describe nuevos polimorfos cristalinos de Tafamidis caracterizados por PXRD (picos a 10.7, 11.8, 13.3° 2θ) sin reportar estructura de cristal único ni coordenadas atómicas.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": false,
+    "error": "Remote end closed connection without response"
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-22T23:08:27.879970+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "openalex_W4324311292",
+  "fuente": "openalex",
+  "url": "https://doi.org/10.1107/s2052520623001282",
+  "doi": "10.1107/s2052520623001282",
+  "titulo": "Exploring the thermal behaviour of the solvated structures of nifedipine",
+  "compuesto": "nifedipine",
+  "forma": null,
+  "estado_estructura": "dudosa",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "the higher temperature N DMF polymorph remains unsolved but our analysis, so far, suggests it is a polymorph of the 1:1 solvate",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "synchrotron",
+  "lambda": 1.54178,
+  "lambda_origen": "regex",
+  "confianza": 0.8,
+  "razon": "El trabajo describe la aislación y caracterización de solvatos de nifedipine, incluyendo un polimorfo N DMF cuya estructura sigue sin resolver (dudosa).",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "XRPD (Fig. 4 ▸ ). These reflections cannot be attributed to any of the metastable forms of NIF ( Fig. S6",
+      "Fig. 3 ▸ ( a ) shows the surface plot of the XRPD"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": false,
+    "error": "Remote end closed connection without response"
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": null,
+  "fecha_extraccion": "2026-12-23T12:58:46.661245+00:00"
+}

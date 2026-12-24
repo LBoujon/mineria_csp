@@ -1,0 +1,103 @@
+{
+  "id": "europepmc_PMC10401642",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC10401642",
+  "doi": "10.1021/acs.cgd.3c00584",
+  "titulo": "Navigating the Complex Solid Form Landscape of the Quercetin Flavonoid Molecule.",
+  "compuesto": "quercetin",
+  "forma": "QA2",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "However, the QA2 crystal structure remains unsolved.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "Cu Kα1",
+  "lambda": 0.154,
+  "lambda_origen": "regex",
+  "confianza": 0.95,
+  "razon": "El trabajo resuelve la estructura de QA pero confirma que QA2 sigue sin resolver pese a tener PXRD y SSNMR.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "Figure S1 for comparison. The solid taken from the 100% ethanol slurry exhibits a different PXRD",
+      "Figure 1 summarizes briefly the most common solid forms of quercetin reported in literature, showing the powder X-ray"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 74,
+    "ejemplos": [
+      {
+        "file": "1501794",
+        "formula": "- C24 H24 N4 O10 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "10.3089",
+        "b": "14.8531",
+        "c": "15.1994",
+        "beta": "100.612",
+        "sg": "P 1 21/c 1",
+        "year": "2011"
+      },
+      {
+        "file": "1501795",
+        "formula": "- C21 H16 N2 O8 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "4.978",
+        "b": "12.636",
+        "c": "15.571",
+        "beta": "97.63",
+        "sg": "P -1",
+        "year": "2011"
+      },
+      {
+        "file": "1542784",
+        "formula": "- C39 H46 N6 O7 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "9.076",
+        "b": "8.9616",
+        "c": "22.501",
+        "beta": "93.554",
+        "sg": "P 1 c 1",
+        "year": "2015"
+      },
+      {
+        "file": "1542785",
+        "formula": "- C31 H34 N4 O7 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "15.831",
+        "b": "9.3122",
+        "c": "20.211",
+        "beta": "104.415",
+        "sg": "P 1 21/c 1",
+        "year": "2015"
+      },
+      {
+        "file": "1542786",
+        "formula": "- C27 H30 N2 O9 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "9.3506",
+        "b": "10.912",
+        "c": "13.002",
+        "beta": "84.048",
+        "sg": "P -1",
+        "year": "2015"
+      }
+    ]
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-22T23:49:44.992197+00:00"
+}

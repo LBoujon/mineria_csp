@@ -1,0 +1,4 @@
+# Patentes de polimorfos del piloto 1 (ID o URL de Google Patents, uno por línea)
+EP2292609A1   # Rufinamida forma beta
+US10703724B2  # Vadadustat formas CS1 y CS8
+US11208391B2  # Tafamidis forma ácida Azad

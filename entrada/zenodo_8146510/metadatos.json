@@ -1,0 +1,28 @@
+{
+  "id": "zenodo_8146510",
+  "fuente": "zenodo",
+  "url": null,
+  "doi": "10.5281/zenodo.8146510",
+  "titulo": "Navigating the Complex Solid Form Landscape of the Quercetin Flavonoid Molecule",
+  "compuesto": "Quercetin",
+  "forma": "solvatos de etanol y metanol (isostructurales)",
+  "estado_estructura": "sin_resolver",
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "Two elusive isostructural solvates of quercetin were obtained from ethanol and methanol. The obtained crystals were characterized experimentally, but the crystallographic structure could not be solved due to their high instability.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": false,
+  "radiacion": null,
+  "lambda": null,
+  "confianza": 0.95,
+  "razon": "El texto indica explícitamente que dos solvatos isostructurales de quercetin (etanol y metanol) no pudieron resolverse por su inestabilidad, aunque se caracterizaron experimentalmente.",
+  "ficheros_disponibles": [
+    "File_explanations_Quercetin.txt"
+  ],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "csd_comprobada": false,
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-22T22:42:07.015770+00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "openalex_W3114735186",
+  "fuente": "openalex",
+  "url": "https://doi.org/10.3390/molecules26010065",
+  "doi": "10.3390/molecules26010065",
+  "titulo": "Preparation and Solid-State Characterization of Eltrombopag Crystal Phases",
+  "compuesto": "Eltrombopag",
+  "forma": "Form Xa (1:1 DMSO Solvate)",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "calidad_pxrd": "desconocido",
+  "cita_literal": "heating Form X at around 140 °C quantitatively generates a still unknown crystal phase (Form Xa, in the following)",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": null,
+  "lambda": null,
+  "lambda_origen": null,
+  "confianza": 0.85,
+  "razon": "El texto indica explícitamente que Form Xa es una fase cristalina aún desconocida (estructura no resuelta) detectada por termodifracción, caracterizada como polvo puro tras enfriamiento.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": false,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "Figure 1 Raw X-ray powder diffraction (XRPD"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 0,
+    "ejemplos": []
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-23T21:06:55.336141+00:00"
+}

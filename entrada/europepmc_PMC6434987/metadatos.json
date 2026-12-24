@@ -1,0 +1,53 @@
+{
+  "id": "europepmc_PMC6434987",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC6434987",
+  "doi": "10.1007/s10853-018-2324-2",
+  "titulo": "The effect of ball mass on the mechanochemical transformation of a single-component organic system: anhydrous caffeine.",
+  "compuesto": "anhydrous caffeine",
+  "forma": "metastable intermediate phase",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "calidad_pxrd": "pura",
+  "cita_literal": "While the structure of this metastable phase remains unknown, the XRPD patterns suggest that the same phase is formed on milling either of the two anhydrous polymorphs.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "synchrotron",
+  "lambda": 0.14169,
+  "lambda_origen": "regex",
+  "confianza": 0.95,
+  "razon": "El texto confirma que la estructura de la fase metastable intermedia de cafeína anhidra sigue desconocida y se caracteriza por PXRD.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": false,
+    "pxrd_en_figura": false,
+    "ejemplos": []
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 1,
+    "ejemplos": [
+      {
+        "file": "2100202",
+        "formula": "- C8 H10 N4 O2 -",
+        "commonname": "caffeine",
+        "chemname": "1,3,7-Trimethylpurine-2,6-dione",
+        "a": "14.9372",
+        "b": "14.9372",
+        "c": "6.898",
+        "beta": "90",
+        "sg": "R 3 c :H",
+        "year": "2005"
+      }
+    ]
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-23T19:33:34.850845+00:00"
+}

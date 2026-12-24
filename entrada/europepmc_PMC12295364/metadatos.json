@@ -1,0 +1,41 @@
+{
+  "id": "europepmc_PMC12295364",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC12295364",
+  "doi": "10.3390/gels11070509",
+  "titulo": "Polymorphic Control in Pharmaceutical Gel-Mediated Crystallization: Exploiting Solvent-Gelator Synergy in FmocFF Organogels.",
+  "compuesto": "nilutamide",
+  "forma": "new polymorph exhibiting SHG activity",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "We also present compelling evidence for a new polymorph exhibiting second-harmonic generation (SHG) activity. This would represent the first non-centrosymmetric nilutamide form discovered, suggesting the gel matrix induces symmetry breaking during crystallization.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "Cu Kα1",
+  "lambda": 0.71073,
+  "lambda_origen": "regex",
+  "confianza": 0.85,
+  "razon": "El abstract reporta un nuevo polimorfo de nilutamide con actividad SHG (no-centrosimétrico) caracterizado por PXRD, DSC, FTIR, SXRD y microscopía SHG, pero no indica que su estructura cristalina haya sido resuelta; sigue sin resolver.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "powder X-ray diffraction (PXRD) peaks between 5° and 15° 2θ ( Figure S2",
+      "powder X-ray diffraction (PXRD) peaks between 5° and 15° 2θ ( Figure S2 ). Figure 4"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": false,
+    "error": "Remote end closed connection without response"
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-23T12:40:13.806847+00:00"
+}

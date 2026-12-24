@@ -1,0 +1,40 @@
+{
+  "id": "europepmc_PMC9781920",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC9781920",
+  "doi": "10.3390/molecules27248652",
+  "titulo": "Reinvestigating the Preferential Enrichment of DL-Arginine Fumarate: New Thoughts on the Mechanism of This Far from Equilibrium Crystallization Phenomenon.",
+  "compuesto": "DL-arginine fumarate",
+  "forma": "pure anhydrous enantiomer",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "The pure enantiomer of this molecular salt can be obtained by dehydration of the hydrated form and although its crystal structure is unknown, its powder diffraction pattern is different from that of the racemic form, thus indicating a different structure.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": null,
+  "lambda": null,
+  "lambda_origen": null,
+  "confianza": 0.95,
+  "razon": "El texto afirma explícitamente que la estructura cristalina del enantiomero puro anhidro es desconocida (unknown) y que su patrón de difracción de polvo es diferente al de la forma racémica, indicando una fase distinta sin resolver.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": false,
+    "ejemplos": [
+      "Figure S4 ). The unattributed peaks are hardly imputable to the newly reported structure by Manoj et al. [ 26 ]. Several ex situ XRPD"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": false,
+    "error": "<urlopen error [Errno 111] Connection refused>"
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-22T23:54:50.600995+00:00"
+}

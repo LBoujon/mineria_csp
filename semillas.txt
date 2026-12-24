@@ -1,0 +1,3 @@
+# Semillas: art\u00edculos relevantes ya conocidos (un DOI por l\u00ednea)
+10.1021/acs.cgd.3c00584   # Klitou 2023, quercetina QA2
+10.1021/acs.cgd.4c00293   # Petrick/Braun 2024, flavona III

@@ -1,0 +1,103 @@
+{
+  "id": "europepmc_PMC10088478",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC10088478",
+  "doi": "10.1107/s2052520623001282",
+  "titulo": "Exploring the thermal behaviour of the solvated structures of nifedipine.",
+  "compuesto": "nifedipine",
+  "forma": "DMF solvate high-temperature polymorph (N DMF)",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "the higher temperature N DMF polymorph remains unsolved but our analysis, so far, suggests it is a polymorph of the 1:1 solvate",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "synchrotron",
+  "lambda": 1.54178,
+  "lambda_origen": "regex",
+  "confianza": 0.9,
+  "razon": "El texto indica explícitamente que el polimorfo de alta temperatura del solvato DMF (N DMF) permanece sin resolver, aunque se sugiere que es un polimorfo 1:1. El trabajo no lo resuelve.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "XRPD (Fig. 4 ▸ ). These reflections cannot be attributed to any of the metastable forms of NIF ( Fig. S6",
+      "Fig. 3 ▸ ( a ) shows the surface plot of the XRPD"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 9,
+    "ejemplos": [
+      {
+        "file": "2227741",
+        "formula": "- C19 H20 N3 O6 -",
+        "commonname": "Nifedipine–pyrazine (2/1)",
+        "chemname": "3,5-dimethyl 2,6-dimethyl-4-(2-nitrophenyl)-1,4-dihydropyridine-3,5-dicarboxylate–pyrazine (2/1)",
+        "a": "13.6278",
+        "b": "9.1594",
+        "c": "14.4432",
+        "beta": "94.841",
+        "sg": "P 1 21/c 1",
+        "year": "2010"
+      },
+      {
+        "file": "2312369",
+        "formula": "- C17 H18 N2 O6 -",
+        "commonname": "Nifedipine",
+        "chemname": "dimethyl 2,6-dimethyl-4-(2-nitrophenyl)-1,4-dihydropyridine-3,5-dicarboxylate",
+        "a": "10.6713",
+        "b": "10.3971",
+        "c": "14.7824",
+        "beta": "94.545",
+        "sg": "P 1 21/c 1",
+        "year": "2024"
+      },
+      {
+        "file": "2312370",
+        "formula": "- C19 H22 N2 O7 -",
+        "commonname": "nifedipine 1,4-dioxane solvate",
+        "chemname": "dimethyl 2,6-dimethyl-4-(2-nitrophenyl) -1,4-dihydropyridine-3,5-dicarboxylate 1,4-dioxane",
+        "a": "14.0927",
+        "b": "9.2253",
+        "c": "14.5139",
+        "beta": "97.164",
+        "sg": "P 1 21/c 1",
+        "year": "2024"
+      },
+      {
+        "file": "4003680",
+        "formula": "- C17 H18 N2 O6 -",
+        "commonname": "Nifedipine",
+        "chemname": null,
+        "a": "10.567",
+        "b": "10.408",
+        "c": "14.788",
+        "beta": "95.028",
+        "sg": "P 1 21/c 1",
+        "year": "2020"
+      },
+      {
+        "file": "4501640",
+        "formula": "- C19 H24 N2 O7 S -",
+        "commonname": null,
+        "chemname": null,
+        "a": "8.026",
+        "b": "11.9102",
+        "c": "12.2806",
+        "beta": "76.974",
+        "sg": "P -1",
+        "year": "2010"
+      }
+    ]
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-22T23:49:56.718767+00:00"
+}

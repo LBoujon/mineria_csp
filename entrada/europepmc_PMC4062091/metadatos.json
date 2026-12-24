@@ -1,0 +1,43 @@
+{
+  "id": "europepmc_PMC4062091",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC4062091",
+  "doi": "10.1107/s2052252514004229",
+  "titulo": "Acemetacin cocrystals and salts: structure solution from powder X-ray data and form selection of the piperazine salt.",
+  "compuesto": "Acemetacin-nicotinamide",
+  "forma": "cocrystal",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "calidad_pxrd": "pura",
+  "cita_literal": "The ACM–NAM cocrystal (whose X-ray crystal structure is still not determined) exhibited new diffraction lines compared with ACM and the coformer",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "Cu Kα",
+  "lambda": 1.5418,
+  "lambda_origen": "regex",
+  "confianza": 0.95,
+  "razon": "El texto indica explícitamente que la estructura del cocrystal ACM-NAM no está determinada, pero se dispone de patrón PXRD de fase pura (fingerprint pattern matching).",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "PXRD analysis, Fig. S5",
+      "Fig. 7 ▶ b ), a number that is consistent with the kind of similarities observed in their PXRD"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 0,
+    "ejemplos": []
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-23T19:35:12.834725+00:00"
+}

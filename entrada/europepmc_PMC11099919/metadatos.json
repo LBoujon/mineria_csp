@@ -1,0 +1,103 @@
+{
+  "id": "europepmc_PMC11099919",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC11099919",
+  "doi": "10.1021/acs.cgd.4c00293",
+  "titulo": "Flavone Cocrystals: A Comprehensive Approach Integrating Experimental and Virtual Methods.",
+  "compuesto": "Flavone",
+  "forma": "III FL",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": "4",
+  "cita_literal": "III FL could be indexed to a potential monoclinic cell ( P 2 1 , Z ′ = 4), and based on the lattice parameters, appears to be related to II FL . However, we were not able to solve the structure.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": null,
+  "lambda": null,
+  "lambda_origen": null,
+  "confianza": 0.95,
+  "razon": "El texto indica explícitamente que no se pudo resolver la estructura del polimorfo III FL, indexado en P21 con Z'=4.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "powder X-ray diffraction, IR spectroscopy, moisture sorption desorption; and crystallographic information ( PDF ) Supplementary",
+      "PXRD and IR Spectroscopy The PXRD patterns ( Figure 9"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 171,
+    "ejemplos": [
+      {
+        "file": "1511934",
+        "formula": "- C19 H14 O3 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "8.7377",
+        "b": "8.896",
+        "c": "10.4794",
+        "beta": "73.334",
+        "sg": "P -1",
+        "year": "2013"
+      },
+      {
+        "file": "1511935",
+        "formula": "- C20 H18 O4 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "7.3625",
+        "b": "14.6288",
+        "c": "15.1302",
+        "beta": "102.119",
+        "sg": "P 1 21/n 1",
+        "year": "2013"
+      },
+      {
+        "file": "1511936",
+        "formula": "- C19 H14 O4 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "11.8949",
+        "b": "8.9065",
+        "c": "28.0405",
+        "beta": "90",
+        "sg": "P b c a",
+        "year": "2013"
+      },
+      {
+        "file": "1514913",
+        "formula": "- C27 H19 Cl O3 Sn -",
+        "commonname": null,
+        "chemname": null,
+        "a": "9.582",
+        "b": "10.189",
+        "c": "12.743",
+        "beta": "81.682",
+        "sg": "P -1",
+        "year": "2012"
+      },
+      {
+        "file": "1546959",
+        "formula": "- C18 H14 O6 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "5.19667",
+        "b": "13.40708",
+        "c": "42.3221",
+        "beta": "90",
+        "sg": "P 21 21 21",
+        "year": "2017"
+      }
+    ]
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-22T23:50:28.480878+00:00"
+}

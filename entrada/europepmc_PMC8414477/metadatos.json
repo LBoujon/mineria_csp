@@ -1,0 +1,41 @@
+{
+  "id": "europepmc_PMC8414477",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC8414477",
+  "doi": "10.1021/acs.cgd.1c00353",
+  "titulo": "Toward an Understanding of the Propensity for Crystalline Hydrate Formation by Molecular Compounds. Part 2.",
+  "compuesto": "3",
+  "forma": "anhidro",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "3 was observed to form a hydrate but its anhydrous structure remains unknown.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "Cu Kα",
+  "lambda": 1.54178,
+  "lambda_origen": "regex",
+  "confianza": 0.9,
+  "razon": "El texto indica explícitamente que la estructura anhidra del compuesto 3 permanece desconocida, sin indicios de resolución en este trabajo.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "Table S1a in the Supporting Information (SI). 2.3 Crystal Structure of 6· H 2 O from PXRD",
+      "PXRD data (see Table S1b and Figure S18 in the SI). Figure 2"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": false,
+    "error": "IncompleteRead(107496285 bytes read)"
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-22T23:53:41.627494+00:00"
+}

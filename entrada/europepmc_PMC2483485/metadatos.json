@@ -1,0 +1,100 @@
+{
+  "id": "europepmc_PMC2483485",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC2483485",
+  "doi": "10.1107/s0021889806043767",
+  "titulo": "Crystal structure prediction of organic pigments: quinacridone as an example.",
+  "compuesto": "quinacridone",
+  "forma": "β-polymorph",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "In spite of the commercial significance of β-QA and many attempts to grow single crystals, its structure is still unknown in the open literature.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "synchrotron",
+  "lambda": 1.5418,
+  "lambda_origen": "regex",
+  "confianza": 0.95,
+  "razon": "El trabajo predice estructuras pero confirma que la β-quinacridona sigue sin estructura resuelta experimentalmente; solo propone candidatos.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": false,
+    "pxrd_en_figura": false,
+    "ejemplos": []
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 44,
+    "ejemplos": [
+      {
+        "file": "1505064",
+        "formula": "- C42 H54 Cl6 N2 O2 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "5.6794",
+        "b": "18.1714",
+        "c": "21.4441",
+        "beta": "96.877",
+        "sg": "P 1 21/c 1",
+        "year": "2007"
+      },
+      {
+        "file": "1505083",
+        "formula": "- C36 H44 N2 O2 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "9.9439",
+        "b": "11.0047",
+        "c": "13.9991",
+        "beta": "97.908",
+        "sg": "P 1 21/n 1",
+        "year": "2007"
+      },
+      {
+        "file": "1506361",
+        "formula": "- C28 H28 N2 O2 -",
+        "commonname": "5,12-Dibutyl-quinacridone",
+        "chemname": null,
+        "a": "7.4962",
+        "b": "14.7065",
+        "c": "19.2131",
+        "beta": "93.091",
+        "sg": "P 1 21/n 1",
+        "year": "2005"
+      },
+      {
+        "file": "1506362",
+        "formula": "- C32 H36 N2 O2 -",
+        "commonname": "Dibutyl-tetramethyl-quinacridone",
+        "chemname": null,
+        "a": "5.0894",
+        "b": "16.0916",
+        "c": "15.8959",
+        "beta": "98.732",
+        "sg": "P 1 21/c 1",
+        "year": "2005"
+      },
+      {
+        "file": "1513256",
+        "formula": "- C28 H26 F2 N2 O2 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "5.0366",
+        "b": "19.092",
+        "c": "11.454",
+        "beta": "99.39",
+        "sg": "P 1 21/n 1",
+        "year": "2009"
+      }
+    ]
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-22T23:54:03.047762+00:00"
+}

@@ -1,0 +1,103 @@
+{
+  "id": "europepmc_PMC12787670",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC12787670",
+  "doi": "10.1021/acs.cgd.5c01343",
+  "titulo": "Comparative Assessment of Statistical and Thermodynamic Prediction Methods for Solvate Formation: A Case Study with Curcumin and Its Derivatives.",
+  "compuesto": "curcumin",
+  "forma": "solvato con metil acetato (MAC) y agua",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "calidad_pxrd": "desconocido",
+  "cita_literal": "the literature describes evidence of CUR solvates with methyl acetate (MAC) and water, and BDMC solvates with DOX, tetrahydrofuran (THF), and dimethyl sulfoxide (DMSO); however, their crystal structures have not yet been determined.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "synchrotron",
+  "lambda": null,
+  "lambda_origen": null,
+  "confianza": 0.85,
+  "razon": "El texto menciona explícitamente que los solvatos de curcumin con MAC y agua tienen evidencia experimental pero sus estructuras cristalinas no han sido determinadas. No hay indicio de que este trabajo las resuelva.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": false,
+    "ejemplos": [
+      "Supporting Information is available free of charge at https://pubs.acs.org/doi/10.1021/acs.cgd.5c01343 . PXRD"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 130,
+    "ejemplos": [
+      {
+        "file": "1508561",
+        "formula": "- C37 H46 O9 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "9.336",
+        "b": "9.701",
+        "c": "19.187",
+        "beta": "100.441",
+        "sg": "P 1 21 1",
+        "year": "2012"
+      },
+      {
+        "file": "1514794",
+        "formula": "- C24.5 H28.5 Cl1.5 N4 O6 Ru -",
+        "commonname": null,
+        "chemname": null,
+        "a": "8.906",
+        "b": "17.7086",
+        "c": "17.021",
+        "beta": "91.073",
+        "sg": "P 1 21/c 1",
+        "year": "2013"
+      },
+      {
+        "file": "1514795",
+        "formula": "- C34 H31 Cl3 N4 O6 Ru -",
+        "commonname": null,
+        "chemname": null,
+        "a": "23.297",
+        "b": "12.4626",
+        "c": "25.803",
+        "beta": "115.977",
+        "sg": "C 1 2/c 1",
+        "year": "2013"
+      },
+      {
+        "file": "1514796",
+        "formula": "- C66 H58 Cl4 Co2 N8 O21 -",
+        "commonname": null,
+        "chemname": null,
+        "a": "9.1898",
+        "b": "11.3905",
+        "c": "16.2931",
+        "beta": "82.142",
+        "sg": "P -1",
+        "year": "2013"
+      },
+      {
+        "file": "1516490",
+        "formula": "- C19 H14 O2 -",
+        "commonname": "Flavanone 5",
+        "chemname": null,
+        "a": "26.9628",
+        "b": "15.3036",
+        "c": "6.9176",
+        "beta": "90",
+        "sg": "P b c a",
+        "year": "2003"
+      }
+    ]
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-23T14:55:23.831182+00:00"
+}

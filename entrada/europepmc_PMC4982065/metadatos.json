@@ -1,0 +1,43 @@
+{
+  "id": "europepmc_PMC4982065",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC4982065",
+  "doi": "10.1002/chem.201601340",
+  "titulo": "Rationalization of the Color Properties of Fluorescein in the Solid State: A Combined Computational and Experimental Study.",
+  "compuesto": "Fluorescein (zwitterionic tautomer, flsZ)",
+  "forma": "yellow solid",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "calidad_pxrd": "desconocido",
+  "cita_literal": "The flsZ tautomer, on the other hand, produces a yellow solid, for which the crystal structure has not been reported.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": null,
+  "lambda": null,
+  "lambda_origen": null,
+  "confianza": 0.9,
+  "razon": "El texto indica explícitamente que la estructura del tautómero zwitteriónico (flsZ) no ha sido reportada; el trabajo resuelve otras formas pero no esta.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "PXRD, with the green product having significantly greater amount of flsZ impurity at the surface (Supporting Information",
+      "PXRD‐derived crystal structure of flsZ (Figure 5"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 0,
+    "ejemplos": []
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-23T19:32:44.493292+00:00"
+}

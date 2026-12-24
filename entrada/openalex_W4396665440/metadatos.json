@@ -1,0 +1,41 @@
+{
+  "id": "openalex_W4396665440",
+  "fuente": "openalex",
+  "url": "https://doi.org/10.1021/acs.cgd.4c00293",
+  "doi": "10.1021/acs.cgd.4c00293",
+  "titulo": "Flavone Cocrystals: A Comprehensive Approach Integrating Experimental and Virtual Methods",
+  "compuesto": "flavone",
+  "forma": "III FL",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": "4",
+  "cita_literal": "III FL could be indexed to a potential monoclinic cell ( P 2 1 , Z ′ = 4), and based on the lattice parameters, appears to be related to II FL . However, we were not able to solve the structure. Disorder may be present.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": null,
+  "lambda": null,
+  "lambda_origen": null,
+  "confianza": 0.95,
+  "razon": "El texto indica explícitamente que no se pudo resolver la estructura del polimorfo III de flavone, indexado en P21 con Z'=4, sugiriendo desorden.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": true,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "powder X-ray diffraction, IR spectroscopy, moisture sorption desorption; and crystallographic information ( PDF ) Supplementary",
+      "PXRD and IR Spectroscopy The PXRD patterns ( Figure 9"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": false,
+    "error": "<urlopen error _ssl.c:1015: The handshake operation timed out>"
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-23T13:02:15.792839+00:00"
+}

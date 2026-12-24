@@ -1,0 +1,77 @@
+{
+  "id": "openalex_W2323662760",
+  "fuente": "openalex",
+  "url": "https://doi.org/10.1107/s010876730808745x",
+  "doi": "10.1107/s010876730808745x",
+  "titulo": "Five alternative crystal forms produced by crystallisation of a simple alicyclic dialcohol",
+  "compuesto": "1,4-cyclohexanedimethanol",
+  "forma": "tercer polimorfo (anhidro, obtenido secando monohidrato a 70°C)",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "calidad_pxrd": "pura",
+  "cita_literal": "The resulting powder pattern contained eight reflexions only, and the crystal structure could not been solved yet.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": false,
+  "radiacion": null,
+  "lambda": null,
+  "lambda_origen": null,
+  "confianza": 0.9,
+  "razon": "El texto describe un tercer polimorfo anhidro de un dialcohol alicíclico simple (1,4-ciclohexanodimetanol) cuyo patrón PXRD (8 reflexiones) no permitió resolver la estructura; el trabajo resuelve el monohidrato y el primer polimorfo anhidro, pero este tercer forma queda sin resolver.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": false,
+    "pxrd_en_figura": false,
+    "ejemplos": []
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 3,
+    "ejemplos": [
+      {
+        "file": "4503551",
+        "formula": "- C14 H30 N2 O2 -",
+        "commonname": "trans-1,4-cyclohexanedimethanol cis-1,3-diaminocyclohexane co-crystal",
+        "chemname": "trans-1,4-cyclohexanedimethanol cis-1,3-diaminocyclohexane co-crystal",
+        "a": "19.426",
+        "b": "15.4031",
+        "c": "5.173",
+        "beta": "90",
+        "sg": "P n m a",
+        "year": "2008"
+      },
+      {
+        "file": "7218410",
+        "formula": "- C8 H16 O2 -",
+        "commonname": null,
+        "chemname": "trans-1,4-cyclohexanedimethanol",
+        "a": "10.6792",
+        "b": "9.1741",
+        "c": "9.0549",
+        "beta": "100.211",
+        "sg": "P 1 21/c 1",
+        "year": "2014"
+      },
+      {
+        "file": "7218411",
+        "formula": "- C8 H16 O2 -",
+        "commonname": null,
+        "chemname": "trans-1,4-cyclohexanedimethanol",
+        "a": "5.1064",
+        "b": "5.1749",
+        "c": "16.3054",
+        "beta": "81.485",
+        "sg": "P -1",
+        "year": "2014"
+      }
+    ]
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-23T21:09:17.725668+00:00"
+}

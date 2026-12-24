@@ -1,0 +1,54 @@
+{
+  "id": "europepmc_PMC12063060",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC12063060",
+  "doi": "10.1021/acs.cgd.5c00255",
+  "titulo": "One Size Fits All? Development of the CPOSS209 Data Set of Experimental and Hypothetical Polymorphs for Testing Computational Modeling Methods.",
+  "compuesto": "niflumic acid",
+  "forma": "form II",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "A probable form II of NFA has been observed by a fast evaporation technique and characterized by DSC, TGA, IR, and PXRD, but the structure has not been solved.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "synchrotron",
+  "lambda": null,
+  "lambda_origen": null,
+  "confianza": 0.95,
+  "razon": "El texto cita explícitamente que la forma II de ácido niflúmico (NFA) tiene PXRD pero su estructura no está resuelta; el trabajo no la resuelve.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": false,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "PXRD, but the structure has not been solved. 112 Figure 5"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": true,
+    "n_coincidencias": 1,
+    "ejemplos": [
+      {
+        "file": "1505181",
+        "formula": "- C17 H13 F3 N2 O6 -",
+        "commonname": "niflumic acid:maleic acid salt (1:1)",
+        "chemname": "2-(3-(trifluoromethyl)anilino)-nicotinic acid maleic acid",
+        "a": "8.1434",
+        "b": "20.7559",
+        "c": "10.6511",
+        "beta": "110.276",
+        "sg": "P 1 21/c 1",
+        "year": "2007"
+      }
+    ]
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-22T23:51:18.831033+00:00"
+}

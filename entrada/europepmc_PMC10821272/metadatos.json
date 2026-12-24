@@ -1,0 +1,40 @@
+{
+  "id": "europepmc_PMC10821272",
+  "fuente": "europepmc",
+  "url": "https://europepmc.org/article/PMC/PMC10821272",
+  "doi": "10.3390/pharmaceutics16010027",
+  "titulo": "Praziquantel Fifty Years on: A Comprehensive Overview of Its Solid State.",
+  "compuesto": "Praziquantel",
+  "forma": "PZQ-PIM",
+  "estado_estructura": "sin_resolver",
+  "resuelta_en_este_trabajo": false,
+  "tipo_material": "molecular_organico",
+  "z_prima_propuesto": null,
+  "cita_literal": "PZQ-PIM, instead, did not give single crystals and, therefore, its crystal structure was not solved.",
+  "estado_cita": "comprobado",
+  "texto_completo_usado": true,
+  "radiacion": "synchrotron",
+  "lambda": null,
+  "lambda_origen": null,
+  "confianza": 0.95,
+  "razon": "Revisión que menciona PZQ-PIM como cocrystal sin estructura resuelta por falta de monocristales; el trabajo no la resuelve.",
+  "ficheros_disponibles": [],
+  "ficheros_pxrd_sugeridos": [],
+  "ficheros_descargados": [],
+  "pistas_datos_pxrd": {
+    "repositorios": [],
+    "pxrd_en_si": false,
+    "pxrd_en_figura": true,
+    "ejemplos": [
+      "Figure 2 . Figure 2 PXRD"
+    ]
+  },
+  "csd_comprobada": false,
+  "cod_cruce": {
+    "consultado": false,
+    "error": "<urlopen error [Errno 104] Connection reset by peer>"
+  },
+  "modelo_rapido": "nvidia/nemotron-3.5-lightning-30b-a3b",
+  "modelo_intensivo": "nvidia/nemotron-3-ultra-550b-a55b",
+  "fecha_extraccion": "2026-12-23T12:43:52.602647+00:00"
+}
